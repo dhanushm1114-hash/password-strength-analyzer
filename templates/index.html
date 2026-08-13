@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Analyzer</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>Password Strength Analyzer</h1>
+
+            <p>
+                Check your password security instantly.
+            </p>
+
+        </div>
+
+
+        <div class="password-section">
+
+            <label for="password">
+                Enter Password
+            </label>
+
+            <div class="password-input">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="off">
+
+                <button id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-section">
+
+            <div class="strength-header">
+
+                <span>Password Strength</span>
+
+                <span id="strengthText">
+                    Not Checked
+                </span>
+
+            </div>
+
+            <div class="strength-bar">
+
+                <div id="strengthProgress"></div>
+
+            </div>
+
+        </div>
+
+
+        <div class="requirements">
+
+            <h2>Security Requirements</h2>
+
+            <div class="requirement" id="lengthRequirement">
+                <span>○</span>
+                <span>At least 12 characters</span>
+            </div>
+
+            <div class="requirement" id="uppercaseRequirement">
+                <span>○</span>
+                <span>Uppercase letter</span>
+            </div>
+
+            <div class="requirement" id="lowercaseRequirement">
+                <span>○</span>
+                <span>Lowercase letter</span>
+            </div>
+
+            <div class="requirement" id="numberRequirement">
+                <span>○</span>
+                <span>Number</span>
+            </div>
+
+            <div class="requirement" id="specialRequirement">
+                <span>○</span>
+                <span>Special character</span>
+            </div>
+
+        </div>
+
+
+        <div class="suggestions">
+
+            <h2>Suggestions</h2>
+
+            <ul id="suggestionList">
+
+                <li>
+                    Enter a password to receive security suggestions.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <button
+            class="generate-button"
+            id="generatePassword">
+
+            Generate Strong Password
+
+        </button>
+        <button
+    class="copy-button"
+    id="copyPassword">
+
+    Copy Password
+
+</button>
+
+    </div>
+
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>
